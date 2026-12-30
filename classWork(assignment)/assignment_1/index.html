@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>General Knowledge Quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <div class="quiz-card">
+
+        <h1>General Knowledge Quiz</h1>
+
+        <p class="instruction">
+            Enter your details to start the quiz
+        </p>
+
+
+        <form id="studentForm" class="form">
+
+            <!-- Name -->
+
+            <div class="input-box">
+
+                <label for="name">    
+                    Name:
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                >
+
+            </div>
+
+
+
+            <div class="input-box">
+
+                <label for="rollNo">
+                    Roll No.:
+                </label>
+
+                <input
+                    type="number"
+                    id="rollNo"
+                    placeholder="Enter your roll no."
+                >
+
+            </div>
+
+
+            <div class="input-box">
+
+                <label for="branch">
+                    Branch:
+                </label>
+
+                <input
+                    type="text"
+                    id="branch"
+                    placeholder="Enter your branch"
+                >
+
+            </div>
+
+
+
+            <div class="input-box">
+
+                <label for="section">
+                    Section:
+                </label>
+
+                <input
+                    type="text"
+                    id="section"
+                    placeholder="Enter your section"
+                >
+
+            </div>
+
+
+            <button
+                type="submit"
+                id="startButton"
+            >
+                Start Quiz
+            </button>
+
+        </form>
+
+
+        <p class="keyboard-info">
+            Press <b>Enter</b> to start the quiz
+        </p>
+
+    </div>
+
+
+    <script>
+
+        let studentForm = document.getElementById("studentForm");
+
+        studentForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            let name = document.getElementById("name").value.trim();
+
+            let rollNo = document.getElementById("rollNo").value.trim();
+
+            let branch = document.getElementById("branch").value.trim();
+
+            let section = document.getElementById("section").value.trim();
+
+
+            if (
+                name === "" ||
+                rollNo === "" ||
+                branch === "" ||
+                section === ""
+            ) {
+
+                alert("Please fill all the details.");
+
+                return;
+            }
+
+            localStorage.setItem("name", name);
+
+            localStorage.setItem("rollNo", rollNo);
+
+            localStorage.setItem("branch", branch);
+
+            localStorage.setItem("section", section);
+
+            window.location.href = "quiz.html";
+
+        });
+
+
+        let startButton =
+            document.getElementById("startButton");
+
+
+        startButton.addEventListener("mouseover", function() {
+
+            startButton.style.transform = "scale(1.05)";
+
+        });
+
+        startButton.addEventListener("mouseout", function() {
+
+            startButton.style.transform = "scale(1)";
+
+        });
+
+
+        startButton.addEventListener("mousedown", function() {
+
+            startButton.style.transform = "scale(0.95)";
+
+        });
+
+
+        startButton.addEventListener("mouseup", function() {
+
+            startButton.style.transform = "scale(1.05)";
+
+        });
+
+
+
+        document.addEventListener("keydown", function(event) {
+
+            if (event.key === "Enter") {
+
+                console.log("Enter key pressed");
+
+            }
+
+        });
+
+        document.addEventListener("keyup", function(event) {
+
+            console.log("Key released:", event.key);
+
+        });
+
+    </script>
+
+</body>
+
+</html>

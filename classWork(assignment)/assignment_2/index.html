@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Activity Monitoring System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+        <header>
+            <h1>Student Activity Monitoring System</h1>
+        </header>
+
+        <main>
+
+            <section class="student-card">
+
+                <h2>Student Dashboard</h2>
+
+                <div class="student-info">
+
+                    <p>
+                        <strong>Student Name:</strong>
+                        Vineet Rawat
+                    </p>
+
+                    <p>
+                        <strong>Course:</strong>
+                        B.Tech CSE (Data Science)
+                    </p>
+
+                    <p>
+                        <strong>Status:</strong>
+
+                        <span id="status">
+                            Logged Out
+                        </span>
+                    </p>
+
+                </div>
+                <div class="buttons">
+
+                    <button id="loginBtn" class="login">
+                        Login
+                    </button>
+
+                    <button id="assignBtn" class="assign">
+                    Submit Assignment
+                    </button>
+
+                    <button id="logoutBtn" class="logout">
+                        Logout
+                    </button>
+
+                    <button id="exitBtn" class="exit">
+                        Exit Application
+                    </button>
+
+                </div>
+
+            </section>
+            <section class="activity-section">
+
+                <h2>Activity Log</h2>
+
+                <div id="activityLog" class="activity-log">
+
+                    <p class="empty">
+                        No activity yet.
+                    </p>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p>
+                Student Activity Monitoring System 
+            </p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

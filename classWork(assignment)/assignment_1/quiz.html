@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Quiz Questions</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <div class="quiz-container">
+
+        <h1>General Knowledge Quiz</h1>
+
+
+        <div class="student-details">
+
+            <p>
+                <b>Name:</b>
+                <span id="studentName"></span>
+            </p>
+
+            <p>
+                <b>Roll No:</b>
+                <span id="studentRollNo"></span>
+            </p>
+
+            <p>
+                <b>Branch:</b>
+                <span id="studentBranch"></span>
+            </p>
+
+            <p>
+                <b>Section:</b>
+                <span id="studentSection"></span>
+            </p>
+
+        </div>
+
+        <div class="question-number">
+
+            Question
+            <span id="questionNumber">1</span>
+            /
+            <span id="totalQuestions"></span>
+
+        </div>
+
+
+        <div class="timer">
+
+            Time Left:
+            <span id="timer">7</span>
+            seconds
+
+        </div>
+
+
+        <div class="question">
+
+            <h2
+                id="questionText"
+                class="question-text"
+            >
+            </h2>
+
+
+            <div id="options"></div>
+
+        </div>
+
+        <button id="nextButton">
+
+            Next
+
+        </button>
+
+
+        <p class="keyboard-info">
+
+            Keyboard:
+            <b>1-4</b> = Select option |
+            <b>Enter</b> = Next
+
+        </p>
+
+    </div>
+
+
+    <script src="quiz.js"></script>
+
+</body>
+
+</html>

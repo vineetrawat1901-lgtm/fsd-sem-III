@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e3f2fd, #f5f7fa);
+    min-height: 100vh;
+    color: #222;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+
+header {
+    text-align: center;
+    background: #1e3a8a;
+    color: white;
+    padding: 30px 20px;
+    border-radius: 15px 15px 0 0;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+
+main {
+    background: white;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+.student-card {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+.student-card h2,
+.activity-section h2 {
+    margin-bottom: 20px;
+    color: #1e3a8a;
+}
+
+
+.student-info {
+    background: #f8fafc;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+#status {
+    font-weight: bold;
+    color: #dc2626;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+button {
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+    transform: none;
+}
+
+
+.login {
+    background: #16a34a;
+}
+
+.assign {
+    background: #2563eb;
+}
+
+.logout {
+    background: #f59e0b;
+}
+
+.exit {
+    background: #dc2626;
+}
+
+
+.activity-section {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+
+.activity-log {
+    min-height: 120px;
+    max-height: 300px;
+    overflow-y: auto;
+    background: #f8fafc;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+
+.activity {
+    padding: 12px;
+    margin-bottom: 10px;
+    background: white;
+    border-left: 5px solid #2563eb;
+    border-radius: 5px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.activity strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.activity small {
+    display: block;
+    margin-top: 5px;
+    color: #777;
+}
+
+
+.empty {
+    color: #777;
+    text-align: center;
+    padding: 25px;
+}
+
+
+footer {
+    text-align: center;
+    background: #172554;
+    color: white;
+    padding: 15px;
+    border-radius: 0 0 15px 15px;
+}
+
+
+@media (max-width: 600px) {
+
+    .buttons {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}
